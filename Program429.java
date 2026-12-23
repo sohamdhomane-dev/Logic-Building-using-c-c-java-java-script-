@@ -1,0 +1,20 @@
+import java.util.*;
+
+class Program429
+{
+    public static void main(String A[])
+    {
+        Stack <String> sobj = new Stack <String> ();
+
+        System.out.println(sobj.capacity());
+
+        sobj.push("Pune");
+        sobj.push("Nashik");
+        sobj.push("Mumbai");
+        sobj.push("Satara");
+        
+        System.out.println(sobj);       
+        //10
+        //[Pune, Nashik, Mumbai, Satara]
+    }
+}
