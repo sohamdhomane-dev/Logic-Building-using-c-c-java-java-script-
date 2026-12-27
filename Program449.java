@@ -1,0 +1,27 @@
+import java.util.*;
+
+class Program449
+{
+    public static void main(String A[])
+    {
+        //not synchronised(not thread safe)
+        Hashtable <Integer, String> hobj = new Hashtable<Integer, String> ();
+
+        hobj.put(11, "Amit");
+        hobj.put(12, "Sagar");   
+        hobj.put(13, "Rohit");
+        hobj.put(14, "Pooja");
+
+        for(Map.Entry<Integer, String> eobj : hobj.entrySet())
+        {
+            System.out.println("Key : "  + eobj.getKey() + " Value : " + eobj.getValue());
+        }
+    }
+}
+
+/*
+Key : 14 Value : Pooja
+Key : 13 Value : Rohit
+Key : 12 Value : Sagar
+Key : 11 Value : Amit
+*/
